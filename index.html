@@ -1,12 +1,284 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Documentfweabhfjgfxdvkszddcjzczxczsc</title>
-    <h1>Hello World</h1>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="./styles.css" />
+  <title>LashLady</title>
 </head>
 <body>
+  <!-- Topbar -->
+  <div class="topbar">
+    <div class="topbar-left"></div>
 
+    <div class="topbar-center-wrapper">
+      <img src="./images/Group5.png" alt="Logo small" class="logo-small">
+      <span class="topbar-delivery">Free delivery from 100CHF</span>
+    </div>
+
+    <div class="topbar-right">
+      <div class="lang-dropdown">
+        <div class="lang-select">
+          <span class="lang-text">Language</span>
+          <img src="./images/flag-en.png" alt="EN" class="flag">
+          <img src="./images/arrow-down.png" alt="▼" class="arrow">
+        </div>
+
+        <ul class="lang-menu">
+          <li data-flag="./images/flag-en.png" data-lang="EN">
+            <img src="./images/flag-en.png" alt="EN" class="flag"><span>EN</span>
+          </li>
+          <li data-flag="./images/flag-fr.png" data-lang="FR">
+            <img src="./images/flag-fr.png" alt="FR" class="flag"><span>FR</span>
+          </li>
+          <li data-flag="./images/flag-de.png" data-lang="DE">
+            <img src="./images/flag-de.png" alt="DE" class="flag"><span>DE</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="navbar-left">
+      <div class="navbar-search">
+        <span class="search-icon"></span>
+        <input type="text" placeholder="Search" />
+      </div>
+    </div>
+
+    <div class="navbar-center">
+      <img src="./images/Logo.png" alt="Logo center" class="navbar-logo" />
+    </div>
+
+    <div class="navbar-right">
+      <div class="account" id="accountBtn">
+        <img src="./images/Account Icon.png" alt="account-icon" class="account-icon">
+      </div>
+
+      <div class="cart nav-item" data-page="cart">
+      <div class="cart">
+        <img src="./images/Cart.png" alt="cart-icon" class="cart-icon" />
+        <span class="cart-badge">1</span>
+      </div>
+      </div>
+      <div class="booking">Booking</div>
+    </div>
+    
+  </nav>
+
+ <!-- Bottom navbar -->
+<div class="bottom-bar">
+  <nav class="navbar-bottom">
+    
+    <a href="#" class="nav-item" data-page="home">Home</a>
+    <a href="#" class="nav-item" data-page="about">About us</a>
+    <a href="#" class="nav-item" data-page="price">Price list</a>
+    <a href="#" class="nav-item" data-page="shop">Shop</a>
+    <a href="#" class="nav-item" data-page="contact">Contact</a>
+  </nav>
+</div>
+
+<!-- Chỗ hiển thị nội dung -->
+<div id="content"></div>
+
+
+  <!-- Hero section -->
+     <div id="home">
+
+  <div class="hero">
+    <img src="./images/image1.png" alt="Hero Banner" class="hero-img" />
+    <div class="hero-content">
+      <h1 class="hero-title">Welcome to <br>LashLady</h1>
+      <div class="hero-booking">Booking now</div>
+    </div>
+  </div>
+
+  <!-- Section -->
+  <div class="section">
+    <img src="./images/section-bg.png" alt="Background" class="section-bg">
+    <h2 class="section-title">Welcome to Lashlady</h2>
+    <p class="section-desc">
+      At our salon, we believe that your eyes deserve to shine. Specializing in high-quality eyelash extensions, 
+      we offer a wide range of styles—from soft and natural to bold and glamorous—tailored to suit your features, 
+      lifestyle, and personal preferences. With over 4 years of experience and a passion for detail, our mission 
+      is to enhance your natural beauty while ensuring comfort, safety, and long-lasting results. Every set is 
+      applied with precision and care by certified lash professionals in a clean, calm, and relaxing environment. 
+      Whether you're looking to simplify your beauty routine or turn heads with a dramatic new look, we’re here 
+      to give you lashes you’ll fall in love with. Book your appointment today and step out with confidence, 
+      elegance, and that perfect lash flutter.
+    </p>
+  </div>
+
+  <!-- Features -->
+  <div class="features">
+    <div class="feature-item">
+      <img src="./images/feature1.png" alt="Icon" class="feature-icon" />
+      <p class="feature-text">Your text here</p>
+    </div>
+    <div class="feature-item">
+      <img src="./images/feature2.png" alt="Icon" class="feature-icon" />
+      <p class="feature-text">Tailored</p>
+    </div>
+    <div class="feature-item">
+      <img src="./images/feature3.png" alt="Icon" class="feature-icon" />
+      <p class="feature-text">Safety & long-lasting results</p>
+    </div>
+    <div class="feature-item">
+      <img src="./images/feature4.png" alt="Icon" class="feature-icon" />
+      <p class="feature-text">Certified lash professionals</p>
+    </div>
+  </div>
+
+  <!-- Price list -->
+<div class="price-list">Price list</div>
+
+<!-- Images row -->
+<div class="image-row">
+  <div class="image-container" id="image-1">
+      <img src="./images/image2.png" alt="" class="image-box">
+  </div>
+
+  <div class="image-container" id="image-2">
+      <img src="./images/image3.png" alt="" class="image-box">
+  </div>
+</div>
+
+<!-- Section dịch vụ -->
+<section class="lash-services">
+  <div class="service">
+    <h3 class="service-title">Principal service</h3>
+    <p class="service-desc">
+      Classic Eyelash Extensions, Hybrid Lash, Glamour Lashes, Super Mega Volume
+    </p>
+    <div class="service-btn">Booking now</div>
+  </div>
+
+  <div class="service">
+    <h3 class="service-title">Lashes design</h3>
+    <p class="service-desc">
+      Wet Lash, Wispy Lash, Egyptian Lash, Brazilian Lash, Tiktok Trend (Douyin, Anime)
+    </p>
+    <div class="service-btn">Booking now</div>
+  </div>
+</section>
+
+<!-- Welcome Section -->
+<section class="lash-welcome">
+  <img src="./images/nen-welcome.jpg" alt="Welcome Background" class="welcome-bg">
+
+  <div class="welcome-content">
+    <h2 class="welcome-title">Welcome to Lashlady</h2>
+    <p class="welcome-text">
+      Book your appointment today and step out with confidence, elegance, 
+      and that perfect lash flutter.
+    </p>
+    <div class="welcome-btn">Booking now</div>
+  </div>
+</section>
+<!--menu botton-->
+<div class="stats-bar">
+  <div class="stat-item">4 years experience</div>
+  <div class="stat-separator"></div>
+  <div class="stat-item">Tailored</div>
+  <div class="stat-separator"></div>
+  <div class="stat-item">safety, and long-lasting results</div>
+  <div class="stat-separator"></div>
+  <div class="stat-item">certified lash professionals</div>
+    <div class="stat-separator"></div>
+
+</div>
+
+
+
+  <!-- Modals -->
+  <div id="account-modal" class="modal">
+    <div class="modal-content frame-create">
+      <span class="close-btn" id="closeAccount">&times;</span>
+      <h2 class="modal-title">Create an Account</h2>
+      <div class="frame-427319502">
+        <div class="frame-1155"><input type="email" placeholder="Email" required></div>
+        <div class="frame-1156"><input type="password" placeholder="Password" required></div>
+        <div class="frame-1157"><input type="password" placeholder="Confirm Password" required></div>
+        <div class="frame-427319501"><button type="submit">Sign Up</button></div>
+      </div>
+      <div class="switch-login">
+        Already have an account? <span id="goLogin" class="sign-in-text">Sign in</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="login-modal" class="modal">
+    <div class="modal-content frame-login">
+      <span class="close-btn" id="closeLogin">&times;</span>
+      <h2 class="modal-title">Welcome to Lashlady</h2>
+      <div class="frame-427319502">
+        <div class="frame-1155"><input type="email" placeholder="Email" required></div>
+        <div class="frame-1156"><input type="password" placeholder="Password" required></div>
+        
+        <div class="frame-427319501"><button type="submit">Sign In</button></div>
+      </div>
+      <div class="login-options">
+          <div class="stay-signed">
+            <input type="checkbox" id="staySigned" class="stay-checkbox">
+            <label for="staySigned">Stay signed in</label>
+          </div>
+          <div class="forgot-password">Forgot password?</div>
+        </div>
+      <div class="or-divider">
+        <div class="line"></div>
+        <span class="or-text">OR</span>
+        <div class="line"></div>
+      </div>
+      <div class="social-login-container">
+        <button class="google-btn">Log in with Google</button>
+        <button class="facebook-btn">Log in with Facebook</button>
+      </div>
+      <div class="switch-login">
+        <a>Don’t have an account?</a> <span id="goSignup" class="sign-in-text">Sign up</span>
+      </div>
+    </div>
+  </div>
+<!-- Shop by Category -->
+<div class="shop-category">
+  Shop by Category
+</div>
+
+<div class="image-Category-row">
+  <div class="image-Category-item">
+    <div class="image-Category" style="background-image: url('./images/imageCategory1.png');"></div>
+    <span class="image-label">Lash</span>
+  </div>
+
+  <div class="image-Category-item">
+    <div class="image-Category" style="background-image: url('./images/imageCategory2.png');"></div>
+    <span class="image-label">Glue & Liquids</span>
+  </div>
+
+  <div class="image-Category-item">
+    <div class="image-Category" style="background-image: url('./images/imageCategory3.png');"></div>
+    <span class="image-label">Accessory</span>
+  </div>
+
+  <div class="image-Category-item">
+    <div class="image-Category" style="background-image: url('./images/imageCategory4.png');"></div>
+    <span class="image-label">Other</span>
+  </div>
+</div>
+
+
+<!-- Reviews -->
+<h2 class="reviews-title">Reviews</h2>
+
+<!-- Quote icon -->
+<div class="quote-icon">“</div>
+
+
+  <script src="./main.js"></script>
+</body>
+</html>
+
+  <script src="./main.js"></script>
 </body>
 </html>
